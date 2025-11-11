@@ -1,0 +1,34 @@
+# Node
+node_modules
+npm-debug.log
+yarn-debug.log
+yarn-error.log
+package-lock.json
+
+# Environment
+.env
+.env.local
+.env.development
+.env.production
+
+# Build
+dist
+build
+coverage
+.cache
+
+# Logs
+logs
+*.log
+
+# Editor
+.vscode
+.idea
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Apollo Sandbox cache
+apollo.config.js
