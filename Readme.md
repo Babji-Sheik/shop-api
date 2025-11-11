@@ -1,3 +1,25 @@
+# 🛍️ Shop API Server
+
+Built with a modern backend stack that unifies REST, GraphQL, and SDK integrations for seamless e-commerce operations.  
+This project combines performance, scalability, and flexibility — optimized for real-world commerce systems.
+
+**Tech Stack Highlights**
+
+**Node.js** — Core runtime powering the entire backend  
+**TypeScript** — Strongly typed structure for reliability and clarity  
+**Express.js** — Lightweight and flexible web framework for REST APIs  
+**Apollo GraphQL** — Schema-based API layer for structured data queries  
+**PostgreSQL** — Relational database for reliable data persistence  
+**Elasticsearch** — High-performance search and indexing engine  
+**Redis** — In-memory caching layer for speed and efficiency  
+**Axios** — HTTP client for outbound service calls and SDK communication  
+**Swagger** — Live API documentation for REST endpoints  
+**Shopify SDK** — Integration for product and order synchronization  
+**Custom SDK** — Unified access layer for apps and third-party integrations  
+**Caching Layer** — Intelligent caching of REST and GraphQL responses for ultra-fast retrieval
+
+
+
 # Shop API Server
 
 This project powers a unified e-commerce backend built on Node and Express.  
